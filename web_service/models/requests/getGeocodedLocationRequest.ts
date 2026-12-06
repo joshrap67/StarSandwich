@@ -1,3 +1,3 @@
 export interface GetGeocodedLocationRequest {
-	address: string;
+  address: string;
 }

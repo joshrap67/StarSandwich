@@ -1,5 +1,5 @@
-import CoordinateModel from "../coordinateModel";
+import CoordinateModel from '../coordinateModel';
 
 export default interface MakeStarSandwichRequest {
-	coordinates: CoordinateModel;
+  coordinates: CoordinateModel;
 }

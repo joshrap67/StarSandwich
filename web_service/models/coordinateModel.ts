@@ -1,4 +1,4 @@
 export default interface CoordinateModel {
-	latitude: number;
-	longitude: number;
+  latitude: number;
+  longitude: number;
 }

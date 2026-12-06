@@ -1,6 +1,6 @@
-import {StarResponse} from "./starResponse";
+import { StarResponse } from './starResponse';
 
 export interface StarSandwichResponse {
-	starAbove: StarResponse;
-	starBelow: StarResponse;
+  starAbove: StarResponse | null;
+  starBelow: StarResponse | null;
 }
