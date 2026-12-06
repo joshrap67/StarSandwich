@@ -159,3 +159,5 @@ app.*.map.json
 # Any zip files ignore
 *zip
 *.csv
+
+.idea/

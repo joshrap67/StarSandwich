@@ -1,6 +1,6 @@
-import CoordinateModel from "../coordinateModel";
+import CoordinateModel from '../coordinateModel';
 
-export interface GeocodedLocationResponse{
-	coordinates: CoordinateModel;
-	formattedAddress: string;
+export interface GeocodedLocationResponse {
+  coordinates: CoordinateModel;
+  formattedAddress: string;
 }
